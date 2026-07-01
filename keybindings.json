@@ -91,6 +91,16 @@
         "when": "vim.mode == 'Normal' && (editorTextFocus || !inputFocus)"
     },
     {
+        "key": "space k",
+        "command": "workbench.action.terminal.toggleTerminal",
+        "when": "vim.mode == 'Normal' && (editorTextFocus || !inputFocus)"
+    },
+    {
+        "key": "space k",
+        "command": "workbench.action.terminal.kill",
+        "when": "vim.mode == 'Normal' && (editorTextFocus || !inputFocus)"
+    },
+    {
         "key": "ctrl+h",
         "command": "workbench.action.navigateLeft",
         "when": "workbench.action.terminal.focus"
